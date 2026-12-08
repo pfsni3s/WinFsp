@@ -52,3 +52,11 @@ You can present almost any storage or data source as a regular Windows drive tha
 You can also install it via Chocolatey:
 ```bash
 choco install winfsp
+
+
+🧪 Quick Test (MEMFS)After installation you can quickly test WinFsp:Bashnet use X: \\memfs64\test
+X:
+echo Hello from WinFsp > hello.txt
+dir
+type hello.txt
+net use X: /delete
